@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+backend/clearflow.db
+
+frontend/node_modules/
+frontend/dist/
+
+.env
+.env.*
+!.env.example
